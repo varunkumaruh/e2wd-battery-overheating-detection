@@ -1,0 +1,27 @@
+[
+  {
+    "supplied_filename": "esp32_003.ino",
+    "repository_path": "firmware/esp32_003/esp32_003.ino",
+    "sha256": "484cbd612a1eb4e7dd61e4101c02991a97c0c2b2ba954ac99514443b9f1805b1"
+  },
+  {
+    "supplied_filename": "ev_dashboard.py",
+    "repository_path": "dashboard/ev_dashboard.py",
+    "sha256": "9cfb40f53981d3262b279ef82a8ba1ee9726d9aba068cc1f6d3f297628b04ef0"
+  },
+  {
+    "supplied_filename": "working.webp",
+    "repository_path": "images/working.webp",
+    "sha256": "70d512fe0cf22757de262e2ee97c2c16ba0fd0d15b2dcf006857fd655624b917"
+  },
+  {
+    "supplied_filename": "TVS_iQube_EV_Diagnostic_System.pdf",
+    "repository_path": "docs/original/TVS_iQube_EV_Diagnostic_System.pdf",
+    "sha256": "70f41e2c758448220993fdcd44e8d4c8dde066328ec494fa2335fc76a3514f79"
+  },
+  {
+    "supplied_filename": "Early_battery_overheating_detection_in_two_wheeler_Ev.pptx",
+    "repository_path": "docs/original/Early_battery_overheating_detection_in_two_wheeler_Ev.pptx",
+    "sha256": "bba6985ec1c213d1b66fb61fc42cc0dbd413f45404053f842da18a5d8a90b0a6"
+  }
+]

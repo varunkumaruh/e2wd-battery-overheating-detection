@@ -1,0 +1,26 @@
+[
+  {
+    "local_file": "images/thermal-advisory.png",
+    "original_url": "https://uhvarunkumar.wordpress.com/wp-content/uploads/2026/06/screenshot-2026-04-05-131200.png",
+    "relationship": "published",
+    "sha256": "7114a2464c03bf69cf54b01c6013699f3d106f2cca71aaf92dbddbf6351806e6",
+    "width": 562,
+    "height": 657
+  },
+  {
+    "local_file": "images/thermal-warning.png",
+    "original_url": "https://uhvarunkumar.wordpress.com/wp-content/uploads/2026/06/screenshot-2026-04-05-220029.png",
+    "relationship": "published",
+    "sha256": "ba9b1530205948b3d2b00276fa80e7c4581d22a05d31c92195842607da46bf26",
+    "width": 571,
+    "height": 660
+  },
+  {
+    "local_file": "images/system-flow.png",
+    "original_url": "https://uhvarunkumar.wordpress.com/wp-content/uploads/2026/06/working.png",
+    "relationship": "post attachment",
+    "sha256": "ef2413c6ff54d7f9582b8c672b8356bbff525fdd551f522047ddafa2822a4f9d",
+    "width": 752,
+    "height": 423
+  }
+]
